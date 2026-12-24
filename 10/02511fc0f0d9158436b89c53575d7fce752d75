@@ -1,0 +1,21 @@
+.github/workflows/comment.yml
+  s_f101d821e04b18::t_0772e9a4e6544d 19
+.github/workflows/test.yml
+  s_f101d821e04b18::t_c4d8caf3a1c8d9 18,20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1002511fc0f0d9158436b89c53575d7fce752d75",
+  "prompts": {},
+  "sessions": {
+    "s_f101d821e04b18": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d6188a2a-9590-41e3-b6c1-0a968f090643",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AyushKaul <ayushk.kaul3@gmail.com>"
+    }
+  }
+}
